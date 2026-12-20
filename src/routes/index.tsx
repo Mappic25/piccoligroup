@@ -287,28 +287,33 @@ function Index() {
         {/* HERO */}
         <section className="relative isolate">
           <img
-            src="/sfondo_sito.webp"
+            src="/SFONDO_SITO_1.jpeg"
             alt="Mietitrebbia al lavoro in un campo di grano al tramonto"
             width={1920}
             height={1088}
-            className="absolute inset-0 size-full object-cover"
+            className="absolute inset-0 size-full object-cover object-[58%_center] sm:object-center"
           />
           <div className="absolute inset-0 overlay-hero" />
-          <div className="relative mx-auto max-w-7xl px-5 pt-8 pb-12 text-steel-foreground md:pt-12 md:pb-20">
+          <img
+            src="/logo_piccoligroup.png"
+            alt="www.piccoligroup.it"
+            className="absolute right-4 top-4 z-10 w-28 rounded-sm object-contain drop-shadow-md sm:right-6 sm:w-36 md:right-8 md:top-6 md:w-52 lg:w-60"
+          />
+          <div className="relative mx-auto max-w-7xl px-4 pt-24 pb-10 text-steel-foreground sm:px-5 sm:pt-28 md:pt-12 md:pb-20">
             <p className="eyebrow text-foreground">
               Part. mietitrebbie · Comp. oleodinamici · Macchine agricole
             </p>
-            <h1 className="mt-5 max-w-3xl text-4xl leading-[0.98] md:text-6xl lg:text-7xl">
+            <h1 className="mt-4 max-w-3xl text-[2.25rem] leading-[1.02] sm:text-5xl md:mt-5 md:text-6xl lg:text-7xl">
               Ricambi agricoli per trattori e mietitrebbie.
             </h1>
-            <p className="mt-6 max-w-xl text-lg opacity-85">
+            <p className="mt-5 max-w-xl text-base leading-relaxed opacity-90 sm:text-lg md:mt-6">
               Specialisti in ricambi per mietitrebbie{" "}
               <strong>Arbos, Claas, New Holland, Fiatagri,</strong>{" "}
               <strong>Laverda, Fendt e Massey Ferguson</strong>. Oltre 100.000 articoli in pronta
               consegna e officina autorizzata interna per la riparazione di macchine agricole di
               ogni tipo.
             </p>
-            <div className="mt-20 flex flex-wrap gap-3 md:mt-24">
+            <div className="mt-10 flex flex-wrap gap-3 sm:mt-14 md:mt-24">
               <a href="#contatti" className="btn-base btn-primary">
                 Richiedi un ricambio <ArrowRight className="size-4" />
               </a>
@@ -478,17 +483,17 @@ function Index() {
           <div className="azienda-visual-fade" aria-hidden="true" />
           <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.85fr)]">
             <div className="max-w-3xl">
-              <div className="mb-8 flex flex-wrap gap-x-6 gap-y-2 font-display text-sm font-bold text-foreground">
-                <span className="flex items-baseline gap-1.5">
-                  <span className="text-3xl leading-none">P</span>
+              <div className="mb-8 flex flex-wrap items-baseline justify-start gap-x-8 gap-y-3 font-display text-base font-bold text-foreground sm:text-lg md:text-xl">
+                <span className="flex items-baseline gap-2">
+                  <span className="text-4xl leading-none md:text-5xl">P</span>
                   <span>Part. mietitrebbie</span>
                 </span>
-                <span className="flex items-baseline gap-1.5">
-                  <span className="text-3xl leading-none">C</span>
+                <span className="flex items-baseline gap-2">
+                  <span className="text-4xl leading-none md:text-5xl">C</span>
                   <span>Comp. oleodinamici</span>
                 </span>
-                <span className="flex items-baseline gap-1.5">
-                  <span className="text-3xl leading-none">M</span>
+                <span className="flex items-baseline gap-2">
+                  <span className="text-4xl leading-none md:text-5xl">M</span>
                   <span>Macchine agricole</span>
                 </span>
               </div>

@@ -23,17 +23,17 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 surface-steel border-b border-border/40 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2.5">
+      <div className="mx-auto flex min-h-16 w-full items-center justify-between gap-2 px-3 py-2 md:min-h-20 md:gap-4 md:px-3 md:py-3">
         <a
           href="#top"
           aria-label="PCM srl, Termoli"
           title="www.piccoligroup.it"
-          className="flex h-14 w-40 items-center"
+          className="flex h-12 w-32 shrink-0 items-center md:h-16 md:w-48 lg:h-16 lg:w-52"
         >
-          <img src="/logo.png" alt="PCM srl" className="h-full w-full object-contain" />
+          <img src="/logo.png" alt="PCM srl" className="h-full w-full object-contain object-left" />
         </a>
 
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-5 xl:flex">
           {links.map((l) =>
             l.label === "Contatti" ? (
               <div
@@ -119,7 +119,7 @@ export function Header() {
             rel="noreferrer"
             aria-label="Apri la posizione: Via dei Gelsi 22, Termoli 86039 CB"
             title="Via dei Gelsi 22, Termoli 86039 CB"
-            className="btn-base btn-outline px-3 py-2"
+            className="btn-base btn-outline px-3 py-2 xl:hidden"
           >
             <MapPin className="size-5" />
           </a>
@@ -154,7 +154,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-border/40 px-5 pb-5 pt-2 lg:hidden">
+        <nav className="border-t border-border/40 px-5 pb-5 pt-2 xl:hidden">
           {links.map((l) =>
             l.label === "Contatti" ? (
               <div key={l.href} className="border-b border-border/20">

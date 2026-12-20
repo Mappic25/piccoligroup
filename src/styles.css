@@ -323,3 +323,31 @@
     margin-bottom: 1.1rem;
   }
 }
+
+.mx-auto.max-w-7xl,
+.mx-auto.max-w-6xl {
+  width: 100%;
+  max-width: none;
+}
+
+.mx-auto.px-4 {
+  padding-inline: 0.625rem;
+}
+
+.mx-auto.px-5 {
+  padding-inline: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .mx-auto.px-4,
+  .mx-auto.px-5 {
+    padding-inline: 1rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .mx-auto.px-4,
+  .mx-auto.px-5 {
+    padding-inline: 1.25rem;
+  }
+}
