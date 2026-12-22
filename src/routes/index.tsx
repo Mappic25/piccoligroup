@@ -98,7 +98,7 @@ const categorie = [
         <span className="font-bold text-foreground">
           ARBOS, FIATAGRI, NEW HOLLAND, CLAAS, LAVERDA, FENDT e MASSEY FERGUSON
         </span>
-        : battitori, controbattiture, cinghie, crivelli, elevatori, lame di taglio, scuotipaglia,
+        : battitori, controbattitori, cinghie, crivelli, elevatori, lame di taglio, scuotipaglia,
         cerchi, cambi e riduttori.
       </>
     ),
@@ -123,7 +123,7 @@ const categorie = [
     text: (
       <>
         30.000 particolari oleodinamici{" "}
-        <span className="font-bold text-foreground">SALAMI, SAUER, DANFOSS, LINDE</span>: pompe,
+        <span className="font-bold text-foreground">SALAMI, SAUER, DANFOSS, LINDE, BOSCH REXROTH</span>: pompe,
         distributori, valvole, centraline, scambiatori di calore, cilindri e tenute per cilindri
         oleodinamici.
       </>
@@ -391,7 +391,7 @@ function Index() {
               </h2>
               <p className="mt-4 text-muted-foreground">
                 Da più di venticinque anni il vostro punto di riferimento per ricambi originali e
-                assistenza di alta qualità, pronti ad identificare il pezzo giusto anche su macchine
+                assistenza di alta qualità, pronti ad identificare il ricambio giusto anche su macchine
                 fuori produzione.
               </p>
             </div>
@@ -421,13 +421,22 @@ function Index() {
             <div>
               <div className="rule-amber">
                 <p className="eyebrow text-primary">Officina & Negozio</p>
-                <h2 className="mt-2 text-3xl md:text-5xl">
-                  Ripariamo macchine agricole di ogni tipo
-                </h2>
+                <div className="mt-2 flex items-end justify-between gap-6">
+                  <h2 className="max-w-[22rem] text-3xl md:text-5xl">
+                    Ripariamo macchine agricole di ogni tipo
+                  </h2>
+                  <img
+                    src="/logo_piccoligroup.png"
+                    alt="Piccoli Group"
+                    width={1280}
+                    height={768}
+                    className="w-[min(11rem,38%)] shrink-0 object-contain brightness-0 invert"
+                  />
+                </div>
               </div>
               <p className="mt-4 max-w-lg opacity-80">
-                Interventi in sede e assistenza sul campo: smontaggio, revisione e ricostruzione dei
-                gruppi meccanici e oleodinamici, con i ricambi presi direttamente dal nostro
+                Interventi in sede e assistenza sul campo: smontaggio, revisione e riparazione di
+                gruppi meccanici e oleodinamici, con i ricambi direttamente dal nostro
                 magazzino.
               </p>
               <div className="mt-8 grid gap-5 sm:grid-cols-2">
@@ -484,17 +493,17 @@ function Index() {
           <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.85fr)]">
             <div className="max-w-3xl">
               <div className="mb-8 flex flex-wrap items-baseline justify-start gap-x-8 gap-y-3 font-display text-base font-bold text-foreground sm:text-lg md:text-xl">
-                <span className="flex items-baseline gap-2">
+                <span className="flex items-baseline">
                   <span className="text-4xl leading-none md:text-5xl">P</span>
-                  <span>Part. mietitrebbie</span>
+                  <span>art. mietitrebbie</span>
                 </span>
-                <span className="flex items-baseline gap-2">
+                <span className="flex items-baseline">
                   <span className="text-4xl leading-none md:text-5xl">C</span>
-                  <span>Comp. oleodinamici</span>
+                  <span>omp. oleodinamici</span>
                 </span>
-                <span className="flex items-baseline gap-2">
+                <span className="flex items-baseline">
                   <span className="text-4xl leading-none md:text-5xl">M</span>
-                  <span>Macchine agricole</span>
+                  <span>acchine agricole</span>
                 </span>
               </div>
               <div className="rule-amber">
@@ -569,10 +578,10 @@ function Index() {
 
 {/* CONTATTI */}
 <section id="contatti" className="scroll-mt-24 border-t border-border bg-card">
-  <div className="mx-auto grid max-w-7xl items-start gap-12 px-5 py-20 lg:grid-cols-2">
+  <div className="mx-auto grid max-w-7xl items-stretch gap-12 px-5 py-20 lg:grid-cols-2">
     
     {/* COLONNA SINISTRA: Informazioni di contatto */}
-    <div>
+    <div className="flex h-full flex-col">
       <div className="rule-amber">
         <p className="eyebrow text-muted-foreground">Contatti</p>
         <h2 className="mt-2 text-3xl md:text-5xl">Hai bisogno di aiuto?</h2>
@@ -619,6 +628,14 @@ function Index() {
           Termoli (CB)
         </a>
       </div>
+
+      <img
+        src="/logo_piccoligroup.png"
+        alt="Piccoli Group"
+        width={1280}
+        height={768}
+        className="mt-10 ml-auto w-[220px] max-w-[65%] object-contain lg:mt-auto lg:pb-2"
+      />
     </div>
 
     {/* COLONNA DESTRA: Contenitore mappa isolato (z-0 isolate) per non passare sopra l'header */}
@@ -704,7 +721,7 @@ function Index() {
                   name="ricambio"
                   rows={8}
                   className="rounded-md border border-input bg-card px-3 py-2.5 outline-none focus:border-primary"
-                  placeholder="Descrivi il pezzo che cerchi o il problema riscontrato"
+                  placeholder="Descrivi il ricambio che cerchi o il problema riscontrato"
                 />
               </label>
               <div className="space-y-4">
